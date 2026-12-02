@@ -263,3 +263,4 @@ section { padding: 4rem 0; }
 /* Bezpłatna rozmowa na start */
 .ramka.start { margin: 0 0 1.5rem; }
 .ramka.start h3 { margin-bottom: .25rem; }
+.nw { white-space: nowrap; }
